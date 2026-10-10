@@ -5,7 +5,6 @@
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square\&logo=react\&logoColor=%2361DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat-square\&logo=python\&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC.svg?style=flat-square\&logo=c\&logoColor=black)
-![C%23](https://img.shields.io/badge/C%23-512BD4.svg?style=flat-square\&logo=csharp\&logoColor=white)
 
 ---
 
